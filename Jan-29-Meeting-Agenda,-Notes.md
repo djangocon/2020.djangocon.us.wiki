@@ -22,6 +22,7 @@ Large files but didn’t want to compromise colors!
 * Katherine will miss next week's meeting (2/5), so Joni will send homepage iteration vis Slack DM on the 4th to get feedback 
 * We'll aim to avoid a black footer
 * Joni will get started on the prospectus PDF with the basics and any gathered data/additions can be included when ready :) 
+* Jeff is gathering testimonials [here](https://twitter.com/webology/status/1222605245731295233)
 
 ## Attended By 
 * Joni, Jeff, Katherine, Katia
